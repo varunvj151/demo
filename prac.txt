@@ -1,5 +1,2 @@
 hello everyone
-this is from vs code 
-I am learning Git commands practically.
-reset practically
 hii
