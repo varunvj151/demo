@@ -1,2 +1,4 @@
 hello everyone
 hii
+Learning git stash practically.
+Unfinished feature development.
